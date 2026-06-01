@@ -1,3 +1,4 @@
+#!/usr/bin/env php
 <?php
 // realizando uma requisição http, buscando um doc html
 // e passando para um string os elementos desejados
